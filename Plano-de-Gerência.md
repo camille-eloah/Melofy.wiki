@@ -6,10 +6,10 @@ Plano de Gerência.pdf
 
 # **Histórico de Revisões** 
 
-| Versão  | Autor  | Descrição  |   |   |   | Data |
-| ----- | ----- | :---- | :---- | :---- | :---- | :---- |
-| Draft  | Ariane, Camille, Maria Rita e Nathaly | Versão inicial gerência  | do | plano | de | 18/09/25 |
-| Final | Nathaly Lopes | Versão final do plano |  |  |  | 09/12/25 |
+| Versão  | Autor  | Descrição  | Data |
+| ----- | ----- | :---- | :---- | 
+| Draft  | Ariane, Camille, Maria Rita e Nathaly | Versão inicial do plano de gerência | 18/09/25 |
+| Final | Nathaly Lopes | Versão final do plano  | 09/12/25 |
 
  
 
