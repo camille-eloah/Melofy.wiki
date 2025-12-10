@@ -4,7 +4,7 @@
 
 Versão atual:
 
-<img width="100%" height="1260" alt="Image" src="https://github.com/user-attachments/assets/178d1765-795c-46e9-8e06-5f8c929fbe1c" />
+<img width="100%" alt="Image" src="https://github.com/user-attachments/assets/178d1765-795c-46e9-8e06-5f8c929fbe1c" />
 
 Versão antiga:
 
